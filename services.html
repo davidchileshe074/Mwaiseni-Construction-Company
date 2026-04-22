@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Mwaiseni Construction Company</title>
+    <meta name="description" content="Professional tiling, ceiling installation, concrete kitchen construction, and interior finishing by Mwaiseni Construction Company.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-bar"></div>
+    </div>
+
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">MWAISENI</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="text-gold">Building Excellence...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header" class="subpage-header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-hard-hat text-gold"></i>
+                    MWAISENI<span>CONSTRUCTION</span>
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-btns">
+                    <a href="tel:+260974856684" class="btn btn-outline d-none-mobile"><i class="fas fa-phone"></i> Call Now</a>
+                    <div class="mobile-menu-btn" id="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container" data-aos="fade-up">
+            <h1>Our Services</h1>
+            <p>Expert Construction & Luxury Finishes</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" style="padding: 100px 0;">
+        <div class="container">
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon"><i class="fas fa-th-large"></i></div>
+                    <h3>Tiling Installation</h3>
+                    <p>Every tile we lay is a promise of quality, style, and lasting perfection for your floors and walls.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon"><i class="fas fa-border-all"></i></div>
+                    <h3>Ceiling Installation</h3>
+                    <p>Modern, elegant, and durable ceiling solutions that redefine the atmosphere of your space.</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon"><i class="fas fa-sink"></i></div>
+                    <h3>Concrete Kitchen</h3>
+                    <p>Bespoke concrete kitchen constructions combining durability with high-end luxury finishes.</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon"><i class="fas fa-paint-roller"></i></div>
+                    <h3>Interior Finishing</h3>
+                    <p>The final touch that makes a house a home. Precision painting and finishing for that "wow" factor.</p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Material Delivery</h3>
+                    <p>Reliable and timely delivery of high-quality construction materials to keep your project on track.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Calculator -->
+    <section id="calculator">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h4>Plan Your Project</h4>
+                <h2>Quick Quote Estimator</h2>
+            </div>
+            
+            <div class="calc-container" data-aos="zoom-in">
+                <form class="calc-form" id="quote-form">
+                    <div class="form-group">
+                        <label for="service-type">Select Service</label>
+                        <select id="service-type">
+                            <option value="50">Tiling (per m²)</option>
+                            <option value="40">Ceiling Installation (per m²)</option>
+                            <option value="5000">Kitchen Construction (Basic)</option>
+                            <option value="30">Interior Painting (per m²)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="area-size">Size / Quantity</label>
+                        <input type="number" id="area-size" placeholder="Enter m² or units" min="1" value="1">
+                    </div>
+                    <div class="calc-result">
+                        <h3>Estimated Investment</h3>
+                        <p class="price-display">K <span id="total-price">0.00</span></p>
+                        <p style="font-size: 0.8rem; margin-top: 1rem; opacity: 0.7;">*This is a rough estimate. Final quotes depend on material choice and site conditions.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/260974856684" class="whatsapp-btn" target="_blank" title="Chat with us">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scroll-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-hard-hat text-gold"></i>
+                        MWAISENI<span>CONSTRUCTION</span>
+                    </a>
+                    <p>Premium construction services focused on precision, craftsmanship, and luxury finishes.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone text-gold"></i> +260 974856684</p>
+                    <p><i class="fas fa-envelope text-gold"></i> davidsemba@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mwaiseni Construction Company. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

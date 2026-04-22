@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects | Mwaiseni Construction Company</title>
+    <meta name="description" content="View our recent construction projects, including the Shantumbu kitchen transformation. Modern masterpieces from dust.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-bar"></div>
+    </div>
+
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">MWAISENI</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="text-gold">Building Excellence...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header" class="subpage-header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-hard-hat text-gold"></i>
+                    MWAISENI<span>CONSTRUCTION</span>
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-btns">
+                    <a href="tel:+260974856684" class="btn btn-outline d-none-mobile"><i class="fas fa-phone"></i> Call Now</a>
+                    <div class="mobile-menu-btn" id="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container" data-aos="fade-up">
+            <h1>Our Projects</h1>
+            <p>From Dust to Wow</p>
+        </div>
+    </section>
+
+    <!-- Featured Project Section -->
+    <section id="featured-project" style="padding: 100px 0;">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h4>Transformation Story</h4>
+                <h2>SHANTUMBU PROJECT 🌟</h2>
+            </div>
+
+            <div class="project-container">
+                <div class="before-after-slider" data-aos="fade-right">
+                    <div class="slider-img img-before">
+                        <div class="project-label label-before">Before</div>
+                    </div>
+                    <div class="slider-img img-after" id="after-img">
+                        <div class="project-label label-after">After</div>
+                    </div>
+                    <div class="slider-handle" id="slider-handle"></div>
+                </div>
+                
+                <div class="project-details" data-aos="fade-left">
+                    <h4>The Transformation</h4>
+                    <p>From bare walls and rough floors to a luxurious modern kitchen. This project showcases our commitment to total transformation.</p>
+                    <p>We implemented glossy white finishes, precision cabinetry, and modern lighting to create a space that is as functional as it is beautiful.</p>
+                    
+                    <div class="project-stats">
+                        <div class="stat-item">
+                            <h3><span class="counter">100</span>%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3><span class="counter">24</span></h3>
+                            <p>Days to Complete</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h4>Our Craftsmanship</h4>
+                <h2>Recent Masterpieces</h2>
+            </div>
+
+            <div class="gallery-filters" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="kitchen">Kitchens</button>
+                <button class="filter-btn" data-filter="tiling">Tiling</button>
+                <button class="filter-btn" data-filter="finishing">Finishing</button>
+            </div>
+
+            <div class="gallery-grid" data-aos="fade-up">
+                <div class="gallery-item kitchen" onclick="openLightbox('Assets/673235022_122254922786179924_7728093412624675543_n.jpg')">
+                    <img src="Assets/673235022_122254922786179924_7728093412624675543_n.jpg" alt="Luxury Kitchen">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>View Project</span>
+                    </div>
+                </div>
+                <div class="gallery-item tiling" onclick="openLightbox('Assets/676863549_122254986230179924_954587198077148664_n.jpg')">
+                    <img src="Assets/676863549_122254986230179924_954587198077148664_n.jpg" alt="Precision Tiling">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>View Project</span>
+                    </div>
+                </div>
+                <div class="gallery-item finishing" onclick="openLightbox('Assets/677065598_122255040116179924_3953638710298269954_n.jpg')">
+                    <img src="Assets/677065598_122255040116179924_3953638710298269954_n.jpg" alt="Modern Interior">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>View Project</span>
+                    </div>
+                </div>
+                <div class="gallery-item kitchen" onclick="openLightbox('Assets/678393685_122255036606179924_6839387181483781387_n.jpg')">
+                    <img src="Assets/678393685_122255036606179924_6839387181483781387_n.jpg" alt="Countertop Detail">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>View Project</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <img id="lightbox-img" src="" alt="Lightbox Image">
+    </div>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/260974856684" class="whatsapp-btn" target="_blank" title="Chat with us">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scroll-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-hard-hat text-gold"></i>
+                        MWAISENI<span>CONSTRUCTION</span>
+                    </a>
+                    <p>Transforming spaces from dust to modern masterpieces.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone text-gold"></i> +260 974856684</p>
+                    <p><i class="fas fa-envelope text-gold"></i> davidsemba@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mwaiseni Construction Company. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
